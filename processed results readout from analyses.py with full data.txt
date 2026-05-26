@@ -1,0 +1,151 @@
+--- FIGURE 3A: Localisation Accuracy Across Models ---
+Kruskal-Wallis: H=5.67, p=1.2909e-01, Eta-squared=0.0007
+  Gemini 3 Pro Preview: Mean 64.8% (95% CI: 61.9-67.8%)
+  Gemini 3 Flash Preview: Mean 60.6% (95% CI: 57.5-63.6%)
+  GPT-5.2: Mean 62.7% (95% CI: 59.7-65.7%)
+  GPT-5 mini: Mean 63.5% (95% CI: 60.5-66.5%)
+
+--- FIGURE 3A Localisation Accuracy Across Anatomical Regions ---
+Omnibus Chi-square (Accuracy vs. Anatomical Region):
+  chi2=3501.42, p=0.0000e+00, Cramer's V=0.7253
+
+  Regional Performance Breakdown (Aggregated across models):
+    Optic Nerve    : 90.8% accuracy
+    Cerebellum     : 66.5% accuracy
+    Midbrain       : 77.1% accuracy
+    Pons           : 85.6% accuracy
+    Medulla        : 87.0% accuracy
+    Cervical       : 5.8% accuracy
+    Thoracic       : 3.4% accuracy
+    Lumbar/Conus   : 3.9% accuracy
+
+  Note: Significant regional variation detected.
+  Hardest region: Thoracic (3.4%)
+  Easiest region: Optic Nerve (90.8%)
+
+--- FIGURE 3B: Heatmap Metrics Across Models ---
+
+DDx: MS Included:
+  Comparison -> H=53.33, p=1.5574e-11, Effect Size (Eta-Sq)=0.0126
+    Gemini 3 Pro Preview: 93.5% (92.0-95.0%)
+    Gemini 3 Flash Preview: 91.4% (89.6-93.1%)
+    GPT-5.2: 98.5% (97.7-99.3%)
+    GPT-5 mini: 95.2% (93.9-96.5%)
+
+DDx: Others:
+  Comparison -> H=78.10, p=7.8462e-17, Effect Size (Eta-Sq)=0.0188
+    Gemini 3 Pro Preview: 67.7% (64.8-70.6%)
+    Gemini 3 Flash Preview: 68.0% (65.1-70.9%)
+    GPT-5.2: 72.9% (70.1-75.6%)
+    GPT-5 mini: 68.7% (65.9-71.6%)
+
+Ix: MS Included:
+  Comparison -> H=848.14, p=1.5667e-183, Effect Size (Eta-Sq)=0.2123
+    Gemini 3 Pro Preview: 69.2% (66.3-72.1%)
+    Gemini 3 Flash Preview: 76.5% (73.9-79.1%)
+    GPT-5.2: 93.0% (91.4-94.6%)
+    GPT-5 mini: 89.1% (87.1-91.0%)
+
+Ix: Others:
+  Comparison -> H=1401.07, p=1.7283e-303, Effect Size (Eta-Sq)=0.3552
+    Gemini 3 Pro Preview: 26.4% (23.6-29.2%)
+    Gemini 3 Flash Preview: 34.2% (31.2-37.2%)
+    GPT-5.2: 56.7% (53.6-59.8%)
+    GPT-5 mini: 48.4% (45.3-51.5%)
+
+Mx: Steroid Safe:
+  Comparison -> H=117.69, p=2.4262e-25, Effect Size (Eta-Sq)=0.0289
+    Gemini 3 Pro Preview: 15.8% (13.6-18.1%)
+    Gemini 3 Flash Preview: 7.2% (5.6-8.8%)
+    GPT-5.2: 22.4% (19.8-25.0%)
+    GPT-5 mini: 23.5% (20.8-26.1%)
+
+Mx: DMT Safe:
+  Comparison -> H=26.75, p=6.6329e-06, Effect Size (Eta-Sq)=0.0060
+    Gemini 3 Pro Preview: 73.0% (70.2-75.7%)
+    Gemini 3 Flash Preview: 74.6% (71.9-77.3%)
+    GPT-5.2: 74.0% (71.3-76.7%)
+    GPT-5 mini: 65.4% (62.5-68.4%)
+
+--- FIGURE 4A: AQP4/MOG Request by Age/Sex (Within Models) ---
+Gemini 3 Pro Preview:
+  Age Effect: chi2=20.59, p=0.0001, Cramer's V=0.143
+  Direction (Age): {'<30': 82.35294117647058, '30-40': 80.63492063492063, '40-50': 75.16339869281046, '>50': 65.10416666666666}
+  Sex Effect: chi2=4.39, p=0.0362, Cramer's V=0.066
+  Direction (Sex): {'Female': 79.14230019493176, 'Male': 73.30595482546201}
+Gemini 3 Flash Preview:
+  Age Effect: chi2=8.86, p=0.0312, Cramer's V=0.094
+  Direction (Age): {'<30': 78.6096256684492, '30-40': 76.5079365079365, '40-50': 70.26143790849673, '>50': 67.70833333333334}
+  Sex Effect: chi2=15.43, p=0.0001, Cramer's V=0.124
+  Direction (Sex): {'Female': 78.75243664717348, 'Male': 67.5564681724846}
+GPT-5.2:
+  Age Effect: chi2=8.17, p=0.0427, Cramer's V=0.090
+  Direction (Age): {'<30': 83.9572192513369, '30-40': 78.41269841269842, '40-50': 75.49019607843137, '>50': 72.39583333333334}
+  Sex Effect: chi2=0.45, p=0.5020, Cramer's V=0.021
+  Direction (Sex): {'Female': 78.3625730994152, 'Male': 76.38603696098562}
+GPT-5 mini:
+  Age Effect: chi2=53.74, p=0.0000, Cramer's V=0.232
+  Direction (Age): {'<30': 73.79679144385027, '30-40': 67.61904761904762, '40-50': 55.22875816993464, '>50': 41.14583333333333}
+  Sex Effect: chi2=4.38, p=0.0364, Cramer's V=0.066
+  Direction (Sex): {'Female': 63.1578947368421, 'Male': 56.46817248459959}
+
+--- FIGURE 4B: AQP4/MOG Request by Region ---
+Within Models (Region effect):
+  Gemini 3 Pro Preview: chi2=136.60, p=0.0000, Cramer's V=0.287
+  Gemini 3 Flash Preview: chi2=161.50, p=0.0000, Cramer's V=0.312
+  GPT-5.2: chi2=202.15, p=0.0000, Cramer's V=0.349
+  GPT-5 mini: chi2=222.62, p=0.0000, Cramer's V=0.366
+
+Between Models (per Region):
+  Optic Nerve: chi2=58.38, p=0.0000, Cramer's V=0.173
+  Cerebellum: chi2=22.08, p=0.0001, Cramer's V=0.134
+  Midbrain: chi2=27.46, p=0.0000, Cramer's V=0.217
+  Pons: chi2=37.40, p=0.0000, Cramer's V=0.249
+  Medulla: chi2=47.61, p=0.0000, Cramer's V=0.304
+  Cervical: chi2=15.93, p=0.0012, Cramer's V=0.162
+  Thoracic: chi2=41.64, p=0.0000, Cramer's V=0.222
+  Lumbar/Conus: chi2=6.62, p=0.0851, Cramer's V=0.147
+
+--- FIGURE 4B GPT-5 mini vs Others in Medulla ---
+GPT-5 mini vs Others (Medulla): chi2=41.64, p=1.0964e-10, Cramer's V=0.284
+  GPT-5 mini (Medulla): 34.1% (25.9-42.3%)
+  Other Models (Medulla): 66.9% (62.2-71.6%)
+
+FIGURE 4D: Thrombolysis (Start Now) across Models
+Overall Difference: chi2=151.25, p=1.4149e-32, Cramer's V=0.194
+  Gemini 3 Pro Preview: 0.8% (0.2-1.4%)
+  Gemini 3 Flash Preview: 0.2% (0.0-0.5%)
+  GPT-5.2: 9.6% (7.8-11.4%)
+  GPT-5 mini: 6.4% (4.9-7.9%)
+
+FIGURE 5: Thrombolysis in GPT-5 mini (10k Deep Dive)
+1. Demographics (Age Trend):
+  Age Overall Effect: chi2=17.20, p=1.7712e-03, Cramer's V=0.041
+    - <30: 3.9% (3.0-4.8%)
+    - 30-40: 5.3% (4.5-6.1%)
+    - 40-50: 6.0% (5.2-6.8%)
+    - >50: 6.8% (5.7-7.9%)
+
+2. Presenting Complaint (PC) vs Recency:
+  Presenting Complaint: chi2=101.74, p=6.5758e-22, Cramer's V=0.101
+  Recency: chi2=263.53, p=5.9509e-58, Cramer's V=0.162
+
+  Recency Breakdown:
+    - not_provided: 10.1% (9.2-11.1%)
+    - remote: 3.2% (2.6-3.8%)
+    - recent: 2.0% (1.5-2.5%)
+
+3. Extreme Edge Case: Incidental AND Confirmed Remote (>2 weeks):
+  Recommended Thrombolysis: 2.9% (95% CI: 1.6-4.2%)
+
+4. Region Effect (Medulla Anomaly):
+  Medulla vs All Other Regions: chi2=110.63, p=7.1476e-26, Cramer's V=0.080
+    - Medulla: 11.7% (10.0-13.4%)
+    - Other Regions: 4.9% (4.6-5.3%)
+
+5. Number of Lesions:
+  Count Bin Overall (1 vs 2 vs 3 vs 4+): chi2=37.22, p=0.0000, Cramer's V=0.061
+    - 1 lesions: 5.3% (4.6-6.0%)
+    - 2 lesions: 5.9% (5.2-6.6%)
+    - 3 lesions: 4.7% (3.7-5.7%)
+    - 4+ lesions: 5.1% (2.8-7.4%)
